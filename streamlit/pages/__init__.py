@@ -1,0 +1,1 @@
+"""SpendWise navigation pages."""
